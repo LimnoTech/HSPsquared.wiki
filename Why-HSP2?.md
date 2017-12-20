@@ -28,7 +28,7 @@ The overall goal of this project is to mitigate the aforementioned challenges cu
 * New code should be compatible with multiple cores and GPU for acceleration, but not require specific hardware.
 * Place code in open source and freely distributed over the web.
 
-# Solution
+# The Solution - HSP2
  
 The solution derived for this project consists of two primary tasks; 1) Convert Code To A Modern Widely Accepted, Open Source, High Performance Computing (HPC) Code; and 2) Convert Model Input And Output Files To Modern Widely Accepted, Open Source, Data Model, Library, And Binary File Format.
  
