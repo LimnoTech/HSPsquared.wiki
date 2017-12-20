@@ -37,7 +37,7 @@ The three application modules are:
 * IMPLND - Simulates impervious land area runoff and water quality.
 * RCHRES - Simulates the movement of runoff water and its associated water quality constituents in stream channels and mixed reservoirs.
 
-**PERLND **simulates the water quality and quantity processes that occur on pervious land areas, it is the most frequently used part of HSPF. To simulate these processes, PERLND models the movement of water along three paths: overland flow, interflow, and groundwater flow. Each of these three paths experiences differences in time delay and differences in interactions between water and its various dissolved constituents. A variety of storage zones are used to represent the processes that occur on the land surface and in the soil horizons. Snow accumulation and melt are also included in the PERLND module so that the complete range of physical processes affecting the generation of water and associated water quality constituents can be represented. Some of the many capabilities available in the PERLND module include the simulation of:
+PERLND simulates the water quality and quantity processes that occur on pervious land areas, it is the most frequently used part of HSPF. To simulate these processes, PERLND models the movement of water along three paths: overland flow, interflow, and groundwater flow. Each of these three paths experiences differences in time delay and differences in interactions between water and its various dissolved constituents. A variety of storage zones are used to represent the processes that occur on the land surface and in the soil horizons. Snow accumulation and melt are also included in the PERLND module so that the complete range of physical processes affecting the generation of water and associated water quality constituents can be represented. Some of the many capabilities available in the PERLND module include the simulation of:
 
 * Water budget
 * Snow accumulation and melt
@@ -46,9 +46,9 @@ The three application modules are:
 * Pesticide behavior
 * Movement of a tracer chemical
 
-**IMPLND **is used in urban areas where little or no infiltration occurs. However, some land processes do occur, and water, solids, and various pollutants are removed from the land surface by moving laterally downslope to a pervious area, stream channel, or reservoir. IMPLND includes all of the pollutant washoff capabilities of the commonly used urban runoff models, such as the STORM, SWMM, and NPS models.
+IMPLND is used in urban areas where little or no infiltration occurs. However, some land processes do occur, and water, solids, and various pollutants are removed from the land surface by moving laterally downslope to a pervious area, stream channel, or reservoir. IMPLND includes all of the pollutant washoff capabilities of the commonly used urban runoff models, such as the STORM, SWMM, and NPS models.
 
-**RCHRES **is used to route runoff and water quality constituents simulated by PERLND and IMPLND through stream channel networks and reservoirs. A number of processes can be modeled, including:
+RCHRES is used to route runoff and water quality constituents simulated by PERLND and IMPLND through stream channel networks and reservoirs. A number of processes can be modeled, including:
 
 * Hydraulic behavior
 * Water temperature
