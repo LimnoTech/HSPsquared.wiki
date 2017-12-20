@@ -1,4 +1,4 @@
-# Challenges with Existing HSPF
+## Challenges with Existing HSPF
  
 When the developers created HSPF they implemented a top down approach leveraging what was the standard for structured design.  The idea of the design was to make the system relatively easy to extend, so that users can add their own modules with relatively little disruption of the existing code.  At that time, it was the "hoped that HSPF will become a valuable tool for water resource planners".  Today, over thirty years later, the model remains largely unchanged and is one of the premiere watershed scale environmental models in use.  This is truly remarkable and a testament to the vision and expertise of these developers.  However, the change in technology that has occurred over the last 30 years and our scientific understanding of environmental processes mandates upgrades be made to HSPF to allow it to evolve and continue to be the premiere tool for water resource planners.  Below are some of the challenges that have emerged.  In general, the challenges associated with the legacy software include maintaining the code, upgrading functionality, and integrating with modern technology.
  
@@ -16,7 +16,7 @@ Legacy Code And Data Model Has Limitations In Ability To Integrate With Modern S
 * WDM is not supported by any Commercial Off-The-Shelf (COTS) software and therefore pre-, and post-processing of time series data can be cumbersome.  Currently, the process typically relies on in-house solutions to augment the small number of compatible software products in the public domain that are becoming incompatible with today's operating systems.
 * Code is not MPI enabled to run parallel on a cluster. 
 
-# Project Goal and Objectives
+## Project Goal and Objectives 
  
 The overall goal of this project is to mitigate the aforementioned challenges currently facing the HSPF model so it will continue to be a premiere watershed model into the foreseeable future.  The major objectives to accomplish this goal are shown below.
  
@@ -28,7 +28,7 @@ The overall goal of this project is to mitigate the aforementioned challenges cu
 * New code should be compatible with multiple cores and GPU for acceleration, but not require specific hardware.
 * Place code in open source and freely distributed over the web.
 
-# The Solution - HSP2
+## The Solution - HSP2
  
 The solution derived for this project consists of two primary tasks; 1) Convert Code To A Modern Widely Accepted, Open Source, High Performance Computing (HPC) Code; and 2) Convert Model Input And Output Files To Modern Widely Accepted, Open Source, Data Model, Library, And Binary File Format.
  
