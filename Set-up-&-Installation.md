@@ -23,5 +23,7 @@ Even after setting up the local environment, there are a few extra items that ne
 ## 4. Install package
 `python.exe setup.py install`
 
+## 5. Move the HSP2_data directory.
+
 # Linux
 This is also still in development.
