@@ -21,6 +21,8 @@ Even after setting up the local environment, there are a few extra items that ne
 *Visual c++
 
 ## 4. Install package
+
+The last step is to install the hsp2 package. However I'm going to recommend that we forgo this step for now. You can still import the package if the package is in the same directory and I'm finding there are a few issue that may require tweaks to the source code. 
 `python.exe setup.py install`
 
 # Linux
