@@ -17,7 +17,6 @@ We we're unable to get pip to install this package. Instead we manually installe
 ## 3. Install extra accessories
 Even after setting up the local environment, there are a few extra items that need to be installed 
 
-*wmdtoolbox
 *Fortran compiler
 *Visual c++
 
