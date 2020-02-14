@@ -2,12 +2,17 @@
 These steps are still in development. Please check back later
 
 # Windows
-## 1. Set up a local python environment
-`conda create -n new_environment_name --file reg.txt`
+## 1. Clone the repository 
+Clone a local copy of the repository. 
 
-## 2. Clone the repository 
+## 2. Set up a local python environment
+First we need to set up a local python 2.7 environment. We recommend using [Anaconda](https://www.anaconda.com/distribution/) for this. The repository contains a [LINK NEEDED]( Placeholder) file which contains the required dependencies. 
+
+Start by opening the 'Anaconda Prompt' that was installed alongside of Anaconda, and execute the command below. 
+`conda create -n --file environment.yml`
 
 ## 3. Install extra accessories
+*wmdtoolbox
 *Fortran compiler
 *Visual c++
 
