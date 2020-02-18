@@ -13,7 +13,7 @@ In the next step we'll be using the Conda package manager to automatically find,
 
 >`conda --version`
 
-If the output report that you have version 4.8.1 or newer installed, you can process to step 3. If you have an older version installed, you will first need to update Conda using the following command.
+If the output reports that you have version 4.8.1 (or newer) installed, you can proceed to step 3. If you have an older version installed, you will first need to update Conda using the following command.
 
 >`conda update conda`
 
