@@ -7,7 +7,7 @@ Below are the steps required to install the HSP2 dependencies, and to install th
 Clone a local copy of the repository. 
 
 ## 2. Set up a local python environment
-First we need to set up a local python 2.7 environment. We recommend using [Anaconda](https://www.anaconda.com/distribution/) for this. The repository contains a [environment.yml](https://github.com/LimnoTech/HSPsquared/blob/develop/environment.yml) file which contains the required dependencies. 
+First we need to set up a local python 2.7 environment. We recommend using [Anaconda](https://www.anaconda.com/distribution/) for this. The repository contains a [environment.yml](https://github.com/LimnoTech/HSPsquared/blob/develop/environment.yml) file which lists the required dependencies. 
 
 Start by opening the 'Anaconda Prompt' that was installed alongside of Anaconda, and execute the following commands. 
 
