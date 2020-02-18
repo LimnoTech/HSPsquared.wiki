@@ -11,7 +11,7 @@ First we need to set up a local python 2.7 environment. We recommend using [Anac
 
 Start by opening the 'Anaconda Prompt' that was installed alongside of Anaconda, and execute the following commands. 
 
->`conda create -n --file environment.yml`
+>`conda create --file environment.yml`
 
 ## 3. Install the 'wmdtoolbox' package
 We we're unable to get pip to install this package. Instead we manually installed this from the prep compiled package files available as [https://pypi.org/simple/wdmtoolbox/](https://pypi.org/simple/wdmtoolbox/). We recommend using ['10.10.7.7-cp27-cp27m-win_amd64 version'](https://files.pythonhosted.org/packages/63/c7/bd70b712023898d8e1bcbf486f5f0438a287e6e689e502c80373929f96a5/wdmtoolbox-10.10.7.7-cp27-cp27m-win_amd64.whl#sha256=c6ee3c88d622fb63bfeb540e55a0d04c63e497a3447996bd2a5e81e609d4a21b), which can downloaded by clicking the link
